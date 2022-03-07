@@ -1,6 +1,7 @@
 The most important thing for a lady is stunning thick and lengthy hair. For a man, it is lovely sparkling hair make good-looking and handsome. Both Man and women feel confident about themselves if they have amazing hair on their heads. A Good stylish hair can make stand anyone in the middle of friends, family relatives or colleagues on any activities like events, festivals or marriages. The advantage of having thick hair is it can be cut or colored with the desired style and fashion. A Man or Woman in society is always taken into respect if they have cute covered hair on heads.
 
 On the other hand, bald people are always recognized for their baldness which makes them ashamed always. Bald men often feel ashamed and inferior. For some genetic reasons baldness starts for some people at the age of 25 years and seems to be disfigured. Do not lose your hair as well as be confident about small issues which can affect your body and bring severe health issues.
+![hair implant surgery](https://hairsynergy.com/wp-content/uploads/2021/11/hair-implant-singapore.jpg)
 
 Stop caring about being bald, turn off the shame about losing hair, and never worry about it again as you have reached the correct place “Hair Synergy” One of the best Singapore hair restoration services.
 The reasons of hair loss may be: 
@@ -22,6 +23,8 @@ The benefits of visiting our hair restoration centre:
 As a hair regrowth expert, we celebrate for each affected person when he is going with smile and confidence. We make clear the patients approximately what we do and Why we do. we strive to get “before and later” growing results from the patients. Not only for hair regrowth services, We've also made success memories on thicker and shiner hair.
 
 With All our patients we use to say that the problem resolves itself when the stress reduces. More people are now experiencing chronic stress, which can contribute to cycle of thinning, shedding, and delayed hair regrowth. Because of why making full stop to stress is so necessary. Small practices in your daily life can bring more changes like meditations and exercises.
+
+![hair implant services](https://hairsynergy.com/wp-content/uploads/2021/11/hair-implant-surgery.jpg)
 
 The Steps to take control are simple:
 •	Consult with a hair regrowth consultant.
@@ -48,6 +51,8 @@ It is a new method without stitches in which the surgeon extracts hair follicles
 •	Hair loss can cause worry, sadness, and other mental issues; however, [FUE hair transplant method](https://hairsynergy.com/fue-method/) can help you regain your confidence back.
 •	No Scaring
 •	Restore your hair fast without having to wait weeks for it to grow back
+
+![hair transplant services](https://hairsynergy.com/wp-content/uploads/2021/04/33259-1024x823.jpg)
 
 Is FUE hair transplant right for me?
 
